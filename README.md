@@ -84,6 +84,7 @@ python src/make_charts.py
 Графики сохраняются в папке `charts`.
 
 Интерактивный дашборд создан в Yandex DataLens.
+https://datalens.yandex/xhs45g3s8s5ef?_share_link=public
 
 ## Подробный отчёт
 
